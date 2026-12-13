@@ -12,6 +12,18 @@
 
 LocationAlarm wakes you or reminds you when you reach a place: your stop on a train or coach, the shops, or anywhere you pin on the map. Alarms and history stay on the phone, and the online map can be switched off.
 
+### Alarms
+
+- **Train or coach:** Wake up near your stop.
+- **Reminders:** Shop, home or medicine reminders tied to a place.
+- **Readiness checks:** Tests sound, vibration and screen-off alarms before you rely on them.
+
+### Maps
+
+- **Optional online map:** OpenStreetMap tiles and search, which you can turn off.
+- **Offline alarms:** Alarms use the phone's GPS and work without the map.
+- **Miles or metres:** Your choice of units.
+
 ## Download the LocationAlarm APK
 
 - **Official download:** [torusapps.com/locationalarm](https://torusapps.com/locationalarm/), with the app's screens, release notes and privacy X-ray.
